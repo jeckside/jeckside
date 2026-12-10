@@ -1,38 +1,28 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Eugene (jeckside) — Practical software, causal analytics, and evidence-driven tooling" src="./assets/banner-dark.svg" width="100%" />
-</picture>
+# Eugene (`jeckside`)
 
-I build reliable tools across **Python, TypeScript, and Kotlin** — spanning Windows system diagnostics, causal trading replay systems, local-first mobile apps, and reproducible computer vision pipelines. Everything public here is structured around inspectable results: explicit data contracts, deterministic tests, and readable reports.
-
----
+I build practical software in **Python, TypeScript, and Kotlin**: Windows diagnostics, causal trading replay labs, local-first apps, and reproducible ML pipelines. My focus is on systems whose results can be verified directly through logs, tests, explicit data contracts, and readable reports.
 
 ## Selected Projects
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[wakelens](https://github.com/jeckside/wakelens)** | Desktop diagnostic app explaining why a Windows PC woke from sleep (`powercfg`, wake timers, Power-Troubleshooter), with 6-language UI (incl. RTL) and Markdown evidence reports | `TypeScript` · `Electron` · `Windows` |
-| **[trading-bot-showcase](https://github.com/jeckside/trading-bot-showcase)** | Public architecture overview of a private trading system: signal pipeline, look-ahead guards, replay-vs-live parity checks, and tested mock runtime | `Python` · `SQLite` · `pytest` |
+| **[wakelens](https://github.com/jeckside/wakelens)** | Desktop app explaining why a Windows PC woke from sleep (`powercfg`, wake timers, Power-Troubleshooter), with 6-language UI (incl. RTL) and Markdown reports | `TypeScript` · `Electron` · `Windows` |
+| **[trading-bot-showcase](https://github.com/jeckside/trading-bot-showcase)** | Public overview of a private trading system: signal pipeline, look-ahead guards, replay-vs-live parity checks, and tested mock runtime | `Python` · `SQLite` · `pytest` |
 | **[market-replay-lab](https://github.com/jeckside/market-replay-lab)** | Causal candle-by-candle signal replay lab with zero future leakage, `R`-unit trade accounting, and inspectable metrics | `Python` · `Backtesting` · `pytest` |
-| **[muscle-load-lab](https://github.com/jeckside/muscle-load-lab)** | Local-first Android app for workout load estimation, regional muscle balance, and progression hints with unit-tested domain logic | `Kotlin` · `Jetpack Compose` · `Room` |
+| **[muscle-load-lab](https://github.com/jeckside/muscle-load-lab)** | Local-first Android app for workout load estimation, regional muscle balance, and progression hints with tested domain logic | `Kotlin` · `Jetpack Compose` · `Room` |
 | **[family-budget-telegram-bot](https://github.com/jeckside/family-budget-telegram-bot)** | Local-first Telegram bot for two-person budget tracking with custom billing cycles, category limits, and weekly analytics | `Python` · `aiogram 3` · `SQLite` |
 | **[galaxy10-lab3](https://github.com/jeckside/galaxy10-lab3)** | Reproducible CV pipeline on Galaxy10 DECaLS: SHA-256 deduplication, custom SE-CNN, ConvNeXt-Tiny transfer learning, denoising sparse autoencoder, and D4 TTA | `Python` · `PyTorch` · `CUDA` |
 
 ### Utilities & Diagnostics
 
-- **[windows-startup-audit](https://github.com/jeckside/windows-startup-audit)** — read-only PowerShell diagnostics for auditing Windows startup entries, Run keys, and scheduled tasks.
-- **[docx-template-filler](https://github.com/jeckside/docx-template-filler)** — CLI utility for populating `.docx` templates from explicit JSON mappings without modifying the source template.
-
----
+- **[windows-startup-audit](https://github.com/jeckside/windows-startup-audit)**: read-only PowerShell script for auditing Windows startup entries, Run keys, and scheduled tasks.
+- **[docx-template-filler](https://github.com/jeckside/docx-template-filler)**: CLI tool for filling `.docx` templates from explicit JSON mappings without modifying the source template.
 
 ## Engineering Approach
 
-- **Evidence over guesswork** — debugging backed by logs, unit tests, structured DB inspection (SQLite, PostgreSQL, MongoDB), and reproducible reports.
-- **Correctness by design** — causal evaluation with zero look-ahead leakage, read-only diagnostics by default, explicit data contracts.
-- **Clean public / private boundaries** — exchange configs, runtime logs, account data, and raw research stay private; public repositories expose architecture, tests, and safe runnable demos.
-
----
+- **Evidence over guesswork:** debugging backed by logs, unit tests, structured DB inspection (SQLite, PostgreSQL, MongoDB), and simple reproducible reports.
+- **Correctness by design:** causal evaluation with no look-ahead leakage, read-only diagnostics by default, explicit data contracts.
+- **Clean public/private boundaries:** exchange configs, runtime logs, account data, and raw research stay private; public repos expose architecture, tests, and safe runnable demos.
 
 ## Tech Stack
 
