@@ -19,29 +19,6 @@ I build reliable tools across **Python, TypeScript, and Kotlin** — spanning Wi
 | **[family-budget-telegram-bot](https://github.com/jeckside/family-budget-telegram-bot)** | Local-first Telegram bot for two-person budget tracking with custom billing cycles, category limits, and weekly analytics | `Python` · `aiogram 3` · `SQLite` |
 | **[galaxy10-lab3](https://github.com/jeckside/galaxy10-lab3)** | Reproducible CV pipeline on Galaxy10 DECaLS: SHA-256 deduplication, custom SE-CNN, ConvNeXt-Tiny transfer learning, denoising sparse autoencoder, and D4 TTA | `Python` · `PyTorch` · `CUDA` |
 
-### Interface Previews
-
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://github.com/jeckside/wakelens">
-        <img src="https://raw.githubusercontent.com/jeckside/wakelens/main/docs/assets/wakelens-v030-dashboard-en.png" height="270" alt="WakeLens Dashboard" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/jeckside/wakelens"><b>WakeLens</b></a> — Windows wake diagnostics &amp; evidence cards</sub>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://github.com/jeckside/muscle-load-lab">
-        <img src="https://raw.githubusercontent.com/jeckside/muscle-load-lab/main/docs/screenshots/mll-dark-final.png" height="270" alt="Muscle Load Lab Dashboard" />
-        &nbsp;
-        <img src="https://raw.githubusercontent.com/jeckside/muscle-load-lab/main/docs/screenshots/mll-dark-week-fixed.png" height="270" alt="Muscle Load Lab Weekly Analytics" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/jeckside/muscle-load-lab"><b>Muscle Load Lab</b></a> — Android training load &amp; weekly analytics</sub>
-    </td>
-  </tr>
-</table>
-
 ### Utilities & Diagnostics
 
 - **[windows-startup-audit](https://github.com/jeckside/windows-startup-audit)** — read-only PowerShell diagnostics for auditing Windows startup entries, Run keys, and scheduled tasks.
