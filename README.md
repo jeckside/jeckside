@@ -1,6 +1,6 @@
 # Eugene Volokitin
 
-Computational mathematics and systems engineering: coding theory, combinatorial search, Windows diagnostics, and verifiable software. My work focuses on artifacts that can be checked independently through exact verifiers, unit tests, explicit data contracts, and readable reports.
+Computational mathematics, cryptographic circuit optimization, and systems engineering: coding theory, combinatorial search, Windows diagnostics, and verifiable software. My work focuses on artifacts that can be checked independently through exact verifiers, unit tests, explicit data contracts, and readable reports.
 
 Saint Petersburg · SUAI · [volokitineugene@gmail.com](mailto:volokitineugene@gmail.com)
 
@@ -8,6 +8,7 @@ Saint Petersburg · SUAI · [volokitineugene@gmail.com](mailto:volokitineugene@g
 
 | Repository | Result | Artifacts & Verification |
 | :--- | :--- | :--- |
+| **[crypto-circuit-records](https://github.com/jeckside/crypto-circuit-records)** | 91 triple-verified Boolean and XOR circuits for NIST MDS linear layers (`-3,328` XOR gates, 8 new `D_min`) and ISO/IEC S-boxes (CLEFIA, ARIA, SM4, Camellia, AES; 163-circuit Pareto archive) | Preprint (`LaTeX`) · Verilog, C, Python |
 | **[qubit-stabilizer-code-records](https://github.com/jeckside/qubit-stabilizer-code-records)** | Six mutually independent primitive qubit stabilizer codes (incl. `[[69,47,6]]_2` and `[[164,144,5]]_2`) improving **91 entries** of `codetables.de/QECC` | [Zenodo DOI](https://doi.org/10.5281/zenodo.25095439) · Python, Magma |
 | **[nonbinary-linear-code-records](https://github.com/jeckside/nonbinary-linear-code-records)** | Five primitive non-binary linear codes over GF(3) and GF(4) via joint nested quasi-twisted orbit optimization, improving **19 entries** of `codetables.de` (`+2` at `[221,13,127]_3`) | [Zenodo DOI](https://doi.org/10.5281/zenodo.25084522) · Magma, Python |
 | **[ramsey-c4-kn-records](https://github.com/jeckside/ramsey-c4-kn-records)** | Certified `C4`-free witness graphs and zero-dependency exact verifiers for cycle-complete Ramsey numbers `R(C4, Km)`, including a new 7-regular tetracirculant for `R(C4, K14) >= 53` | [Independent Check](https://erdosproblemaday.com/submission/ceahpk) · Python, Rust |
@@ -40,7 +41,7 @@ Saint Petersburg · SUAI · [volokitineugene@gmail.com](mailto:volokitineugene@g
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | `Python` · `TypeScript` · `Kotlin` · `Rust` · `PowerShell` · `Bash` |
+| **Languages** | `Python` · `TypeScript` · `Kotlin` · `C` · `Rust` · `Verilog` · `PowerShell` · `Bash` |
 | **Research & Verification** | `Magma` · `NumPy` · `SciPy` · `PyTorch` · `scikit-learn` · `Pandas` · `LaTeX` |
 | **Apps & Interfaces** | `Electron` · `Jetpack Compose` · `Android` · `aiogram` |
 | **Storage & Tooling** | `PostgreSQL` · `MongoDB` · `SQLite` · `Room` · `pytest` · `Git` |
