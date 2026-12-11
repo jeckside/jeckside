@@ -1,34 +1,46 @@
-# Eugene (`jeckside`)
+# Eugene Volokitin
 
-I build practical software in **Python, TypeScript, and Kotlin**: Windows diagnostics, causal trading replay labs, local-first apps, and reproducible ML pipelines. My focus is on systems whose results can be verified directly through logs, tests, explicit data contracts, and readable reports.
+Computational mathematics and systems engineering: coding theory, combinatorial search, Windows diagnostics, and verifiable software. My work focuses on artifacts that can be checked independently through exact verifiers, unit tests, explicit data contracts, and readable reports.
 
-## Selected Projects
+Saint Petersburg · SUAI · [volokitineugene@gmail.com](mailto:volokitineugene@gmail.com)
+
+## Research & Verified Records
+
+| Repository | Result | Artifacts & Verification |
+| :--- | :--- | :--- |
+| **[qubit-stabilizer-code-records](https://github.com/jeckside/qubit-stabilizer-code-records)** | Six mutually independent primitive qubit stabilizer codes (incl. `[[69,47,6]]_2` and `[[164,144,5]]_2`) improving **91 entries** of `codetables.de/QECC` | [Zenodo DOI](https://doi.org/10.5281/zenodo.25095439) · Python, Magma |
+| **[nonbinary-linear-code-records](https://github.com/jeckside/nonbinary-linear-code-records)** | Five primitive non-binary linear codes over GF(3) and GF(4) via joint nested quasi-twisted orbit optimization, improving **19 entries** of `codetables.de` (`+2` at `[221,13,127]_3`) | [Zenodo DOI](https://doi.org/10.5281/zenodo.25084522) · Magma, Python |
+| **[ramsey-c4-kn-records](https://github.com/jeckside/ramsey-c4-kn-records)** | Certified `C4`-free witness graphs and zero-dependency exact verifiers for cycle-complete Ramsey numbers `R(C4, Km)`, including a new 7-regular tetracirculant for `R(C4, K14) >= 53` | [Independent Check](https://erdosproblemaday.com/submission/ceahpk) · Python, Rust |
+
+**Upstream contribution:** Merged covering array constructions `CA(261; 4, 19, 3)` and `CA(94; 5, 17, 2)` into the Covering Array Table ([`chrispbsmolen/ca-tools#240`](https://github.com/chrispbsmolen/ca-tools/pull/240)).
+
+## Selected Engineering
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[wakelens](https://github.com/jeckside/wakelens)** | Desktop app explaining why a Windows PC woke from sleep (`powercfg`, wake timers, Power-Troubleshooter), with 6-language UI (incl. RTL) and Markdown reports | `TypeScript` · `Electron` · `Windows` |
-| **[trading-bot-showcase](https://github.com/jeckside/trading-bot-showcase)** | Public overview of a private trading system: signal pipeline, look-ahead guards, replay-vs-live parity checks, and tested mock runtime | `Python` · `SQLite` · `pytest` |
+| **[wakelens](https://github.com/jeckside/wakelens)** | Desktop diagnostic app explaining why a Windows PC woke from sleep (`powercfg`, wake timers, Power-Troubleshooter), with 6-language UI (incl. RTL) and Markdown evidence reports | `TypeScript` · `Electron` · `Windows` |
+| **[trading-bot-showcase](https://github.com/jeckside/trading-bot-showcase)** | Public architecture overview of a private trading system: signal pipeline, look-ahead guards, replay-vs-live parity checks, and tested mock runtime | `Python` · `SQLite` · `pytest` |
 | **[market-replay-lab](https://github.com/jeckside/market-replay-lab)** | Causal candle-by-candle signal replay lab with zero future leakage, `R`-unit trade accounting, and inspectable metrics | `Python` · `Backtesting` · `pytest` |
 | **[muscle-load-lab](https://github.com/jeckside/muscle-load-lab)** | Local-first Android app for workout load estimation, regional muscle balance, and progression hints with tested domain logic | `Kotlin` · `Jetpack Compose` · `Room` |
-| **[family-budget-telegram-bot](https://github.com/jeckside/family-budget-telegram-bot)** | Local-first Telegram bot for two-person budget tracking with custom billing cycles, category limits, and weekly analytics | `Python` · `aiogram 3` · `SQLite` |
-| **[galaxy10-lab3](https://github.com/jeckside/galaxy10-lab3)** | Reproducible CV pipeline on Galaxy10 DECaLS: SHA-256 deduplication, custom SE-CNN, ConvNeXt-Tiny transfer learning, denoising sparse autoencoder, and D4 TTA | `Python` · `PyTorch` · `CUDA` |
 
-### Utilities & Diagnostics
+### Other Projects & Utilities
 
-- **[windows-startup-audit](https://github.com/jeckside/windows-startup-audit)**: read-only PowerShell script for auditing Windows startup entries, Run keys, and scheduled tasks.
+- **[galaxy10-lab3](https://github.com/jeckside/galaxy10-lab3)**: Reproducible PyTorch computer vision pipeline on Galaxy10 DECaLS (SHA-256 deduplication, custom SE-CNN, ConvNeXt-Tiny transfer learning, denoising sparse autoencoder, D4 TTA).
+- **[family-budget-telegram-bot](https://github.com/jeckside/family-budget-telegram-bot)**: Local-first Telegram bot for two-person budget tracking with custom billing cycles, category limits, and weekly analytics (`Python`, `aiogram 3`, `SQLite`).
+- **[windows-startup-audit](https://github.com/jeckside/windows-startup-audit)**: Read-only PowerShell script for auditing Windows startup entries, Run keys, and scheduled tasks.
 - **[docx-template-filler](https://github.com/jeckside/docx-template-filler)**: CLI tool for filling `.docx` templates from explicit JSON mappings without modifying the source template.
 
 ## Engineering Approach
 
-- **Evidence over guesswork:** debugging backed by logs, unit tests, structured DB inspection (SQLite, PostgreSQL, MongoDB), and simple reproducible reports.
-- **Correctness by design:** causal evaluation with no look-ahead leakage, read-only diagnostics by default, explicit data contracts.
-- **Clean public/private boundaries:** exchange configs, runtime logs, account data, and raw research stay private; public repos expose architecture, tests, and safe runnable demos.
+- **Verification over assumptions:** exact independent verifiers, unit tests, SHA-256 artifact checksums, structured DB inspection, and reproducible reports.
+- **Correctness by design:** causal evaluation with zero look-ahead leakage, read-only diagnostics by default, explicit data contracts.
+- **Clean public/private boundaries:** exchange configs, runtime logs, account data, and raw research stay private; public repositories expose certificates, architecture, tests, and safe runnable demos.
 
-## Tech Stack
+## Technical Stack
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4B8BBE) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![Kotlin](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=A97BFF) ![PowerShell](https://img.shields.io/badge/PowerShell-161b22?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTM5MUZFIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSI1IDE3IDExIDExIDUgNSIvPjxsaW5lIHgxPSIxMyIgeTE9IjE5IiB4Mj0iMjAiIHkyPSIxOSIvPjwvc3ZnPg%3D%3D) ![Bash](https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=4EAA25) |
-| **Apps & UI** | ![Electron](https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=9FEAF9) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161b22?style=flat-square&logo=jetpackcompose&logoColor=4285F4) ![Android](https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=3DDC84) ![aiogram](https://img.shields.io/badge/aiogram-161b22?style=flat-square&logo=telegram&logoColor=26A5E4) |
-| **Data & ML** | ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Pandas](https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=E2E8F0) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E) |
-| **Storage & Tooling** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=699ECA) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248) ![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=4DA6FF) ![pytest](https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=0A9EDC) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032) |
+| **Languages** | `Python` · `TypeScript` · `Kotlin` · `Rust` · `PowerShell` · `Bash` |
+| **Research & Verification** | `Magma` · `NumPy` · `SciPy` · `PyTorch` · `scikit-learn` · `Pandas` · `LaTeX` |
+| **Apps & Interfaces** | `Electron` · `Jetpack Compose` · `Android` · `aiogram` |
+| **Storage & Tooling** | `PostgreSQL` · `MongoDB` · `SQLite` · `Room` · `pytest` · `Git` |
